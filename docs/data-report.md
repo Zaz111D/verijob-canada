@@ -1,6 +1,6 @@
 # Rapport de contrôle des données
 
-> Généré automatiquement par `npm run data` le 2026-11-26. Ne pas modifier à la main.
+> Généré automatiquement par `npm run data` le 2026-11-30. Ne pas modifier à la main.
 
 ## 1. Fichiers publiés (`apps/pwa/public/data/`)
 
@@ -32,11 +32,11 @@
 | postings.json | 1 753 | 245 Ko | 37 Ko |
 | african-recruiters.json | 7 | 6 Ko | 2 Ko |
 | permits-africa.json | 53 | 12 Ko | 3 Ko |
-| international-offers.json | 186 | 193 Ko | 27 Ko |
 | proposals-status.json | 1 | 0 Ko | 0 Ko |
+| region-offers.json | 2 247 | 1 295 Ko | 247 Ko |
 | regions-status.json | 17 | 3 Ko | 1 Ko |
 | events-status.json | 2 | 1 Ko | 1 Ko |
-| **Total** | | **15 370 Ko** | **3 023 Ko** |
+| **Total** | | **16 473 Ko** | **3 242 Ko** |
 
 Chaque fichier contient `{ source, fetchedAt, recordCount, data }`. L'appli ne charge le fichier d'une province que lorsqu'on en a besoin.
 
@@ -167,11 +167,11 @@ Chaque fichier contient `{ source, fetchedAt, recordCount, data }`. L'appli ne c
 
 ## 9. Offres ouvertes aux candidats de l'étranger (API Adzuna, tri VériJob)
 
-- 58 requêtes, 890 annonces lues, **186 ouvertes à l'international**, 48 écartées (Canada exigé).
+Version publiée gardée (données du 2026-11-26, 186 offres) — ⚠ échec de l'API : Adzuna : HTTP 503 (sewing machine operator).
 
 ## 10. Offres actuelles avec lien direct (API Adzuna)
 
-Version publiée gardée (données du 2026-11-19, 970 offres).
+Version publiée gardée (données du 2026-11-19, 970 offres) — ⚠ échec de l'API : Adzuna : HTTP 503 (livestock worker).
 
 ## 11. Règles en préparation
 
@@ -179,8 +179,8 @@ Version publiée gardée (données du 2026-11-19, 970 offres).
 
 ## 12. Régions (Kenora, pilotes PICR / PICRF, Québec en région)
 
-- Offres des villes en région (API Adzuna) : version publiée gardée (données du 2026-11-23, 2 250 offres).
-- Sources contrôlées : 17. **⚠ Liste ou page changée : Steinbach, ontario-oinp-owp — relever la nouvelle liste (data/manual/designated-employers.csv) ou relire la page, puis mettre à jour rules.json.**
+- Offres des villes en région (API Adzuna) : 86 requêtes, 3 399 annonces lues, **2 247 gardées** — ⚠ 2 ville(s) en échec (offres de la semaine précédente gardées).
+- Sources contrôlées : 17. **⚠ Liste ou page changée : Pictou County, Steinbach, ontario-oinp-owp — relever la nouvelle liste (data/manual/designated-employers.csv) ou relire la page, puis mettre à jour rules.json.**
 
 ## 13. Salons de recrutement
 
