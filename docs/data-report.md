@@ -1,6 +1,6 @@
 # Rapport de contrôle des données
 
-> Généré automatiquement par `npm run data` le 2026-12-04. Ne pas modifier à la main.
+> Généré automatiquement par `npm run data` le 2026-12-07. Ne pas modifier à la main.
 
 ## 1. Fichiers publiés (`apps/pwa/public/data/`)
 
@@ -31,12 +31,12 @@
 | express-entry.json | 40 | 9 Ko | 1 Ko |
 | postings.json | 1 732 | 242 Ko | 36 Ko |
 | african-recruiters.json | 7 | 6 Ko | 2 Ko |
-| international-offers.json | 260 | 267 Ko | 33 Ko |
+| permits-africa.json | 53 | 12 Ko | 3 Ko |
 | proposals-status.json | 1 | 0 Ko | 0 Ko |
-| current-offers.json | 967 | 541 Ko | 108 Ko |
+| region-offers.json | 2 380 | 1 388 Ko | 243 Ko |
 | regions-status.json | 17 | 3 Ko | 1 Ko |
 | events-status.json | 2 | 1 Ko | 1 Ko |
-| **Total** | | **15 971 Ko** | **3 133 Ko** |
+| **Total** | | **16 563 Ko** | **3 237 Ko** |
 
 Chaque fichier contient `{ source, fetchedAt, recordCount, data }`. L'appli ne charge le fichier d'une province que lorsqu'on en a besoin.
 
@@ -154,7 +154,7 @@ Chaque fichier contient `{ source, fetchedAt, recordCount, data }`. L'appli ne c
 
 ## 6. Entrée express — rondes d'invitations (IRCC)
 
-- 40 rondes gardées, la plus récente le 2026-11-26.
+- 40 rondes gardées, la plus récente le 2026-12-07.
 
 ## 7. Offres du Guichet-Emplois (données ouvertes, mensuelles)
 
@@ -163,15 +163,15 @@ Chaque fichier contient `{ source, fetchedAt, recordCount, data }`. L'appli ne c
 ## 8. Recrutement en Afrique
 
 - Preuves relevées à la main (`data/manual/recrutement-afrique.csv`) : 7 preuves, 7 employeurs.
-- Permis de travail par pays de citoyenneté (IRCC) : ⚠ non mis à jour : fetch failed.
+- Permis de travail par pays de citoyenneté (IRCC) : 53 pays d'Afrique, jusqu'à 2026-09.
 
 ## 9. Offres ouvertes aux candidats de l'étranger (API Adzuna, tri VériJob)
 
-- 58 requêtes, 902 annonces lues, **260 ouvertes à l'international**, 45 écartées (Canada exigé).
+Version publiée gardée (données du 2026-12-04, 260 offres) — ⚠ échec de l'API : Adzuna : HTTP 503 (positive lmia).
 
 ## 10. Offres actuelles avec lien direct (API Adzuna)
 
-- 75 requêtes, 2 191 annonces lues, **967 gardées** (titre conforme au métier).
+Version publiée gardée (données du 2026-12-04, 942 offres) — ⚠ échec de l'API : Adzuna : HTTP 503 (livestock worker).
 
 ## 11. Règles en préparation
 
@@ -179,11 +179,11 @@ Chaque fichier contient `{ source, fetchedAt, recordCount, data }`. L'appli ne c
 
 ## 12. Régions (Kenora, pilotes PICR / PICRF, Québec en région)
 
-- Offres des villes en région (API Adzuna) : version publiée gardée (données du 2026-11-30, 2 201 offres).
+- Offres des villes en région (API Adzuna) : 86 requêtes, 2 938 annonces lues, **2 380 gardées** — ⚠ 16 ville(s) en échec (offres de la semaine précédente gardées).
 - Sources contrôlées : 17. **⚠ Liste ou page changée : Pictou County, Steinbach, ontario-oinp-owp — relever la nouvelle liste (data/manual/designated-employers.csv) ou relire la page, puis mettre à jour rules.json.**
 
 ## 13. Salons de recrutement
 
-- Tirages de l'Alberta : 40, le plus récent le 2026-11-13.
+- Tirages de l'Alberta : 40, le plus récent le 2026-12-01.
 
 - 2 salon(s) vérifié(s). Inscriptions ouvertes : destination-canada.
