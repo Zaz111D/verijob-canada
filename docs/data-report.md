@@ -1,6 +1,6 @@
 # Rapport de contrôle des données
 
-> Généré automatiquement par `npm run data` le 2026-12-21. Ne pas modifier à la main.
+> Généré automatiquement par `npm run data` le 2026-12-24. Ne pas modifier à la main.
 
 ## 1. Fichiers publiés (`apps/pwa/public/data/`)
 
@@ -32,12 +32,11 @@
 | postings.json | 1 732 | 242 Ko | 36 Ko |
 | african-recruiters.json | 7 | 6 Ko | 2 Ko |
 | permits-africa.json | 53 | 12 Ko | 3 Ko |
-| international-offers.json | 403 | 412 Ko | 53 Ko |
+| international-offers.json | 460 | 471 Ko | 58 Ko |
 | proposals-status.json | 1 | 0 Ko | 0 Ko |
-| region-offers.json | 2 339 | 1 363 Ko | 247 Ko |
 | regions-status.json | 17 | 3 Ko | 1 Ko |
 | events-status.json | 2 | 1 Ko | 1 Ko |
-| **Total** | | **16 950 Ko** | **3 294 Ko** |
+| **Total** | | **15 646 Ko** | **3 053 Ko** |
 
 Chaque fichier contient `{ source, fetchedAt, recordCount, data }`. L'appli ne charge le fichier d'une province que lorsqu'on en a besoin.
 
@@ -168,11 +167,11 @@ Chaque fichier contient `{ source, fetchedAt, recordCount, data }`. L'appli ne c
 
 ## 9. Offres ouvertes aux candidats de l'étranger (API Adzuna, tri VériJob)
 
-- 58 requêtes, 838 annonces lues, **403 ouvertes à l'international**, 39 écartées (Canada exigé).
+- 58 requêtes, 848 annonces lues, **460 ouvertes à l'international**, 30 écartées (Canada exigé).
 
 ## 10. Offres actuelles avec lien direct (API Adzuna)
 
-Version publiée gardée (données du 2026-12-17, 1 013 offres) — ⚠ échec de l'API : Adzuna : HTTP 503 (home child care provider).
+Version publiée gardée (données du 2026-12-17, 1 013 offres).
 
 ## 11. Règles en préparation
 
@@ -180,7 +179,7 @@ Version publiée gardée (données du 2026-12-17, 1 013 offres) — ⚠ échec 
 
 ## 12. Régions (Kenora, pilotes PICR / PICRF, Québec en région)
 
-- Offres des villes en région (API Adzuna) : 86 requêtes, 2 904 annonces lues, **2 339 gardées** — ⚠ 14 ville(s) en échec (offres de la semaine précédente gardées).
+- Offres des villes en région (API Adzuna) : version publiée gardée (données du 2026-12-21, 2 035 offres).
 - Sources contrôlées : 17. **⚠ Liste ou page changée : Pictou County, Steinbach, ontario-oinp-owp — relever la nouvelle liste (data/manual/designated-employers.csv) ou relire la page, puis mettre à jour rules.json.**
 
 ## 13. Salons de recrutement
